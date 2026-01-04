@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Saving Circle</string>
+    <string name="default_web_client_id">720812513271-1mq7pd6fmucnu3slc2p9dga3f01r03sk.apps.googleusercontent.com</string>
+
+
+    <string name="tagline">Smart Group Savings Manager</string>
+    <string name="app_logo">App Logo</string>
+
+    <!-- Login Screen -->
+    <string name="login_title">Welcome Back</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="login">Login</string>
+    <string name="logging_in">Logging in, please wait…</string>
+    <string name="footer_text">© 2025 Savings Circle. All rights reserved.</string>
+
+    <!-- Error Messages -->
+    <string name="error_empty_email">Please enter email</string>
+    <string name="error_empty_password">Please enter password</string>
+    <string name="error_invalid_email">Please enter valid email</string>
+    <string name="error_short_password">Password must be at least 6 characters</string>
+    <string name="error_login_failed">Invalid email or password</string>
+    <string name="error_network">Network error. Check your connection.</string>
+    <string name="error_account_not_found">Account not found</string>
+    <string name="error_account_disabled">Account has been disabled</string>
+
+
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+
+
+</resources>

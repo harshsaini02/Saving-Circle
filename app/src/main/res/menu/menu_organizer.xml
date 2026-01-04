@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group android:checkableBehavior="single">
+
+        <!-- Dashboard -->
+        <item
+            android:id="@+id/nav_dashboard"
+            android:icon="@drawable/ic_dashboard"
+            android:title="Dashboard" />
+
+        <!-- My Circles -->
+        <item
+            android:id="@+id/nav_my_circles"
+            android:icon="@drawable/ic_circle"
+            android:title="My Circles" />
+
+        <!-- Members -->
+        <item
+            android:id="@+id/nav_members"
+            android:icon="@drawable/ic_people"
+            android:title="Members" />
+
+        <!-- Transactions -->
+        <item
+            android:id="@+id/nav_transactions"
+            android:icon="@drawable/ic_transaction"
+            android:title="Transactions" />
+
+        <!-- Reports -->
+        <item
+            android:id="@+id/nav_reports"
+            android:icon="@drawable/ic_reports"
+            android:title="Reports" />
+
+    </group>
+
+    <item android:title="Account">
+        <menu>
+            <!-- Settings -->
+            <item
+                android:id="@+id/nav_settings"
+                android:icon="@drawable/ic_settings"
+                android:title="Settings" />
+
+            <!-- Help & Support -->
+            <item
+                android:id="@+id/nav_help"
+                android:icon="@drawable/ic_help"
+                android:title="Help  Support" />
+
+            <!-- Logout -->
+            <item
+                android:id="@+id/nav_logout"
+                android:icon="@drawable/ic_logout"
+                android:title="Logout" />
+        </menu>
+    </item>
+
+</menu>

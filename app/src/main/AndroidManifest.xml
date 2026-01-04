@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <!-- Permissions -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/app_logo"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/app_logo"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.SavingCircle"
+        tools:targetApi="31">
+        <activity
+            android:name=".organizer.AddMemberActivity"
+            android:exported="false" />
+        <activity
+            android:name=".organizer.StartCircleActivity"
+            android:exported="false" />
+        <activity
+            android:name=".organizer.ActiveCirclesActivity"
+            android:exported="false" />
+        <activity
+            android:name=".organizer.CreateCircleActivity"
+            android:exported="false" />
+        <activity
+            android:name=".LoginActivity"
+            android:exported="false" />
+        <activity
+            android:name=".superadmin.AllOrganizersActivity"
+            android:exported="false" />
+        <activity
+            android:name=".superadmin.CreateOrganizerActivity"
+            android:exported="false" />
+        <activity
+            android:name=".superadmin.SuperAdminDashboardActivity"
+            android:exported="false"
+            android:label="Super Admin Dashboard"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".organizer.OrganizerDashboardActivity"
+            android:exported="false"
+            android:label="Organizer Dashboard"
+            android:screenOrientation="portrait"
+            tools:ignore="MissingClass" /> <!-- Login Activity (Main Launcher) -->
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity> <!-- Member Dashboard -->
+        <activity
+            android:name=".member.MemberDashboardActivity"
+            android:exported="false"
+            android:label="Member Dashboard"
+            android:screenOrientation="portrait"
+            tools:ignore="MissingClass" /> <!-- Main Activity (kept for compatibility, but not used as launcher) -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+    </application>
+
+</manifest>
